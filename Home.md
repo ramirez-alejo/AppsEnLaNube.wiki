@@ -9,9 +9,7 @@
 
 * Semanas 1 – 2
 
-Entrega 1 - APLICACIONES WEB ESCALABLES EN UN ENTORNO TRADICIONAL
-
-Link al video -> 
+[Entrega 1](/AppsEnLaNube/wiki/Entrega-1)
 
 * Semanas 3
 
