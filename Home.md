@@ -9,7 +9,7 @@
 
 * Semanas 1 – 2
 
-[Entrega 1](/AppsEnLaNube/wiki/Entrega-1)
+[Entrega 1](/ramirez-alejo/AppsEnLaNube/wiki/Entrega-1)
 
 * Semanas 3
 
