@@ -1,12 +1,22 @@
-## APLICACIONES WEB ESCALABLES EN UN ENTORNO TRADICIONAL
+# APLICACIONES WEB ESCALABLES EN UN ENTORNO TRADICIONAL
 
-### Como ejecutar la aplicacion
+## Diseño de la aplicación
+### Diagrama de contexto
+![Diagrama de contexto](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/6b2b0403-19cf-4a61-bd57-4bc51ba9b26f)
+### Diagrma componente-conector
+![componente-conector](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/88215220-370b-4cc2-a762-7ba2b3eb2f1d)
+### Diagrama de información
+![diagrama de información](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/2aebb310-e219-4a52-a55d-a4aa96a45dc7)
+### Diagrama de despliegue
+![Diagrama de despliegue](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/23a946d1-c0e2-4b8b-8415-02e2fe84c4a9)
 
-#### Prerequisitos
+## Como ejecutar la aplicacion
+
+### Prerequisitos
 1. Docker
 2. Postman
 
-#### Ejecucion
+### Ejecucion
 1. Descargar la branch master, o el release mas reciente
 2. En la raiz del repositorio ejecutar "Docker compose up"
 
