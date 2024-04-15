@@ -4,6 +4,8 @@
 * Camilo Barreto (fc.barreto@uniandes.edu.co)
 * Alejandro Ramirez (a.ramirez1123@uniandes.edu.co)
 
+## Documentacion de postman
+https://documenter.getpostman.com/view/11162638/2sA3BhdDr9
 
 # Entregas
 
