@@ -10,6 +10,10 @@
 ### Diagrama de despliegue
 ![Diagrama de despliegue](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/23a946d1-c0e2-4b8b-8415-02e2fe84c4a9)
 
+## Plan de pruebas
+[E1-Plan de análisis de capacidad.pdf](https://github.com/ramirez-alejo/AppsEnLaNube/files/14973116/E1-Plan.de.analisis.de.capacidad.pdf)
+
+
 ## Como ejecutar la aplicacion
 
 ### Prerequisitos
