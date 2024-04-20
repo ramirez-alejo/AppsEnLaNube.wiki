@@ -3,6 +3,7 @@
 * Augusto Romero Arango (a.romeroa23@uniandes.edu.co)
 * Camilo Barreto (fc.barreto@uniandes.edu.co)
 * Alejandro Ramirez (a.ramirez1123@uniandes.edu.co)
+* Steven Hernandez (s.hernandezr2345@uniandes.edu.co)
 
 ## Documentacion de postman
 https://documenter.getpostman.com/view/11162638/2sA3BhdDr9
