@@ -18,6 +18,8 @@ https://documenter.getpostman.com/view/11162638/2sA3BhdDr9
 
 Entrega 2 - MIGRACIÓN DE UNA APLICACIÓN WEB A LA NUBE PÚBLICA  
 
+[Entrega 2](/ramirez-alejo/AppsEnLaNube/wiki/Entrega-2)
+
 Link al video -> 
 
 * Semanas 4 – 5
