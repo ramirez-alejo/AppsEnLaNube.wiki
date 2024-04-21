@@ -20,7 +20,24 @@
 ## Como ejecutar la aplicacion
 
 ### Prerequisitos
-
+1. Cuenta de GCP, y 4 maquinas virtuales linux (Storage, Rabbit, Worker y WebApp)
+2. Docker instalado en 3 de las maquinas virtuales (Rabbit, Worker y WebApp)
+3. Git instalado en 3 de las maquinas virtuales (Rabbit, Worker y WebApp)
+4. Base de datos postgres pre-existente
 
 ### Ejecucion
+1.  Dentro de las maquinas virtuales (Rabbit, Worker y WebApp), Clonar repo  -> sudo git clone https://github.com/ramirez-alejo/AppsEnLaNube.git
+2. Ir a la carpeta de la aplicacion (Rabbit, Worker y WebApp) -> cd AppsEnLaNube/
+3. Ir a la branch donde se encuentra el codigo configurado para el despliegue independiente (Rabbit, Worker y WebApp) -> sudo git checkout IsolatedComponents
+4. Actualizar el archivo del ambiente con la ip o direccion de la base de datos y usuario, contraseña y la ip del servidor de rabbit (Worker y WebApp)(Para el caso del Worker y WebApp) -> sudo vi .env
+5. Configurar el NFS, como servidor para el caso de la maquina storage y como cliente para el caso de las maquinas Worker y WebApp.
+6.Iniciar la aplicacion (Rabbit, Worker y WebApp) -> sudo docker componse up <nombre de la app> (remplace <nombre de la app> por "rabbit", "app-drones" o "app-drones-worker")
+7. Verifique que el puerto 6000 esta expuesto en la maquina WebApp (app-drones) y tome nota de la ip publica
+Importe la coleccion de Postman "Apps en la Nube.postman_collection" presente en la raiz del repositorio
+8. En postman use el llamado "signup" corespondiente al endpoint/api/auth/signup, registre un usuario de su preferencia
+9. En postman use el llamado "login" corespondiente al endpoint/api/auth/login con las mimas credenciales utilizadas en el paso anterior (email y password)  para autenticarse
+10. En postman use el llamado "Crear task" correspondiente al endpoint /api/tasks para cargar un video mp4, puede descarga videos de prueba de sitios web como "https://sample-videos.com/", la respuesta de este endpoint le indicara un numero de tarea que se ha creado
+11. En postman use el llamado "Get Task" correspondiente al endpoint /api/tasks/:id, reemplazando el id por el que obtuvo en el paso anterior; Repita esta paso hasta que la respuesta indique que el procesamiento sea a completado (status=completed)
+12. En postman use el llamado "Tasks" correspondiente al endpoint /api/tasks para obtener la lista de todas las tareas para el usuario
+
 ## Video de demostracion
