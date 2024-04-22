@@ -14,7 +14,8 @@
 ![image](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/c05d4d73-9ddf-41bd-9c7c-33e2b8ba7941)
 
 
-## Plan de pruebas
+## Plan y ejecucion de pruebas (Análisis de capacidad)
+[E1- Análisis de capacidad.pdf](https://github.com/ramirez-alejo/AppsEnLaNube/files/15057267/E1-.Analisis.de.capacidad.pdf)
 
 
 ## Como ejecutar la aplicacion
