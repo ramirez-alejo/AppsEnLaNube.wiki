@@ -20,22 +20,17 @@ Entrega 2 - MIGRACIÓN DE UNA APLICACIÓN WEB A LA NUBE PÚBLICA
 
 [Entrega 2](/ramirez-alejo/AppsEnLaNube/wiki/Entrega-2)
 
-Link al video -> 
 
 * Semanas 4 – 5
 
 Entrega 3 - DISEÑO E IMPLEMENTACIÓN DE UNA APLICACIÓN WEB ESCALABLE EN LA NUBE PÚBLICA  – ESCALABILIDAD EN LA CAPA WEB
 
-Link al video -> 
 
 * Semanas 6
 
 Entrega 4 - DISEÑO E IMPLEMENTACIÓN DE UNA APLICACIÓN WEB ESCALABLE EN LA NUBE PÚBLICA  – ESCALABILIDAD EN EL BACKGROUND
 
-Link al video -> 
 
 * Semanas 7 – 8
 
 Entrega 4 - MIGRACIÓN DE UNA APLICACIÓN WEB A UNA PLATAFORMA PAAS EN LA NUBE PÚBLICA  
-
-Link al video -> 
