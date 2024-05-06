@@ -8,6 +8,8 @@
 ### Diagrama de información
 
 ### Diagrama de despliegue
+![Despliegue](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/728b8040-8727-4d42-a991-b526e6a9585c)
+
 
 
 ## Plan y ejecución de pruebas (Análisis de capacidad)
