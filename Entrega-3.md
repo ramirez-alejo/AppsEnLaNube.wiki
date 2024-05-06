@@ -2,10 +2,13 @@
 
 ## Diseño de la aplicación
 ### Diagrama de contexto
+![Contexto](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/33edfb5f-3362-42a2-baec-dce84d83fb75)
 
 ### Diagrma componente-conector
+![Componentes](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/d418dc59-6378-4e83-aea5-329b02530260)
 
 ### Diagrama de información
+![Información](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/e0d676df-5951-4d19-a6fb-066fc2ba3977)
 
 ### Diagrama de despliegue
 ![Despliegue](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/728b8040-8727-4d42-a991-b526e6a9585c)
@@ -43,5 +46,5 @@ Importe la coleccion de Postman "Apps en la Nube.postman_collection" presente en
 11. En postman use el llamado "Get Task" correspondiente al endpoint /api/tasks/:id, reemplazando el id por el que obtuvo en el paso anterior; Repita esta paso hasta que la respuesta indique que el procesamiento sea a completado (status=completed)
 12. En postman use el llamado "Tasks" correspondiente al endpoint /api/tasks para obtener la lista de todas las tareas para el usuario
 
-## Video de demostracion
+## Video de demostración
 [Video](https://drive.google.com/file/d/1FFp9egH-sO1F8YsSC02HP5z-0J3U7h-0/view?usp=sharing)
