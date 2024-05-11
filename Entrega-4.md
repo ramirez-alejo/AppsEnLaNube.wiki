@@ -2,16 +2,16 @@
 
 ## Diseño de la aplicación
 ### Diagrama de contexto
-![Contexto]()
+![Contexto](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/a3bada39-2af5-4334-b05b-63b699d3f0ca)
 
 ### Diagrma componente-conector
-![Componentes]()
+![componentes](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/4795a2ae-2d1c-4148-aac2-adbfb9537183)
 
 ### Diagrama de información
-![Información]()
+![informacion](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/64f9870c-0ba1-4672-a9bf-35231e869a8e)
 
 ### Diagrama de despliegue
-![Despliegue]()
+![Despliegue](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/35e3dd80-bd6e-4040-b378-35fb9f50473e)
 
 
 
