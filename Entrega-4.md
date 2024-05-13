@@ -16,7 +16,8 @@
 
 
 ## Plan y ejecución de pruebas (Análisis de capacidad)
-[E2- Análisis de capacidad.pdf]()
+
+[E3- Análisis de capacidad..pdf](https://github.com/ramirez-alejo/AppsEnLaNube/files/15288530/E3-.Analisis.de.capacidad.pdf)
 
 
 
