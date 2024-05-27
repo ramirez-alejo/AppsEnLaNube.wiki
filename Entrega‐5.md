@@ -1,19 +1,4 @@
 # MIGRACIÓN DE UNA APLICACIÓN WEB A UNA PLATAFORMA PAAS EN LA NUBE PÚBLICA
-
-## Diseño de la aplicación
-### Diagrama de contexto
-
-
-### Diagrma componente-conector
-
-
-### Diagrama de información
-
-
-### Diagrama de despliegue
-
-
-
 ## Plan y ejecución de pruebas (Análisis de capacidad)
 
 [E5- Análisis de capacidad.pdf](https://github.com/ramirez-alejo/AppsEnLaNube/files/15445758/E4-.Analisis.de.capacidad.pdf)
