@@ -1,4 +1,20 @@
 # MIGRACIÓN DE UNA APLICACIÓN WEB A UNA PLATAFORMA PAAS EN LA NUBE PÚBLICA
+
+## Arquitectura de la aplicación
+### Diagrama de contexto
+
+![image](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/e1b6a4ed-57a9-4b22-9361-97a68fb3eebc)
+
+### Diagrama de componentes
+![image](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/3fdb783c-4780-4aa2-be6c-10f4e641f665)
+
+### Diagrama de información
+![image](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/63838778-cfa6-47fa-ba32-183708a096a5)
+
+### Diagrama de despliegue
+![image](https://github.com/ramirez-alejo/AppsEnLaNube/assets/142316821/ab1aa2f4-bace-4367-90b3-d8d383492382)
+
+
 ## Plan y ejecución de pruebas (Análisis de capacidad)
 
 [E5- Análisis de capacidad.pdf](https://github.com/ramirez-alejo/AppsEnLaNube/files/15445758/E4-.Analisis.de.capacidad.pdf)
